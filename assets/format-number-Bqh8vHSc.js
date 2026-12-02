@@ -1,0 +1,1 @@
+function e(e,t=2,n){return n?e.toLocaleString(n,{maximumFractionDigits:t}):e.toLocaleString(`en-US`,{maximumFractionDigits:t}).replaceAll(`,`,` `)}export{e as t};
