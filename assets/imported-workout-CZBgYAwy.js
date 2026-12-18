@@ -1,0 +1,1 @@
+var e=/^hevy-[0-9a-f]{64}$/;function t(t){return e.test(t)}export{t};
